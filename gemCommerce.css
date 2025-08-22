@@ -1,0 +1,266 @@
+
+body {
+    background-color:lab(69.19% 1.43 0.5 / 0.933) ;
+    color: white;
+    margin-left: 20px;   /* adjust spacing as needed */
+    margin-right: 20px;  /* adjust spacing as needed */
+}
+
+.top-nav {
+    width: 100%;
+    height: 50px;
+}
+
+.top-button-left {
+  position: fixed;
+  top: 10px;        /* distance from top */
+  left: 10px;       /* distance from left */
+  background-color: white;
+  width: 30%;
+  height: 40px;
+  border: 1px solid #ccc;
+  cursor: default;
+  border-radius: 10px;
+}
+
+.top-button-right {
+  position: fixed;
+  top: 10px;        /* distance from top */
+  right: 10px;      /* distance from right */
+  background-color: white;
+  width: 30%;
+  height: 40px;
+  border: 1px solid #ccc;
+  cursor: default;
+  border-radius: 10px;
+}
+
+.first-container {
+    background-color: white;
+    width: 100%;
+    height: 700px;
+}
+
+.introduction-1 {
+  color: black;
+  text-align: center;
+  font-size: 48px;  
+  font-weight: bold;
+  font-style: normal;
+  margin-top: 100px;   
+  margin-bottom: 5px;
+  padding-top: 60px;  
+}
+
+.introduction-2 {
+  color: black;
+  text-align: center;
+  font-size: 48px;  
+  font-weight: bold;
+  font-style: normal;
+  line-height: 1.2;    
+  margin-top: 0;       
+  margin-bottom: 0;    
+}
+
+/* Row wrapper */
+.row-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* spacing between columns */
+}
+
+/* All columns (1,2,3) */
+.column {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* space between items inside */
+  margin-top: 50px;
+}
+
+/* Responsive images */
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Image + text layout */
+.item {
+  display: flex;
+  align-items: center; /* vertical alignment */
+  gap: 15px;
+}
+
+/* Image size */
+.icon {
+  width: 60px;
+  height: auto;
+  margin-right: 15px;
+}
+
+/* Text beside image */
+.text-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.text-content h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.text-content p {
+  margin: 5px 0 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Only apply vertical centering to column 1 and 3 */
+.column:first-child,
+.column:last-child {
+  justify-content: center; /* centers content vertically */
+}
+
+
+.healthy-dog {
+  background-color: orangered;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 8px;
+  text-align: center;
+  height: 60px;
+  align-items: center;
+  
+}
+
+
+.second-container {
+  background-color: rgb(243, 243, 243);
+  width: 100%;
+  min-height: 400px; /* use min-height instead of fixed */
+  color: black;
+  padding: 20px;
+}
+
+
+.first-column {
+  padding: 20px;
+  background-color: #f5f5f5; /* optional */
+  border-radius: 8px;
+  box-sizing: border-box;
+
+
+}
+.second-column {
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  box-sizing: border-box;
+
+  /* make the image fill the column */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.second-column img {
+  width: 100%;        /* fill width */
+  height: 100%;       /* fill height of column */
+  object-fit: cover;  /* crop and maintain aspect ratio */
+  border-radius: 8px; /* optional rounded corners */
+}
+
+
+.furry-friend {
+  background-color: orangered;
+  width: 100%;
+  height: 40px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: larger;
+}
+span {
+  color: orangered;
+  font-size: x-large;
+   font-weight: 500;
+}
+
+
+.third-container {
+  background-color:white;
+  width: 100%;
+  min-height: 400px; /* use min-height instead of fixed */
+  color: black;
+  padding: 20px;
+
+}
+
+.column-img {
+  height: 400px; /* or whatever height you want */
+  padding: 0;    /* optional: remove padding so image fills edge to edge */
+  border-radius: 8px; /* optional rounded corners */
+  overflow: hidden;   /* hide any overflow from cropping */
+}
+
+.column-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* fill the container without stretching */
+  display: block;
+}
+
+
+.column-text {
+  display: flex;            /* enable flex layout */
+  flex-direction: column;   /* stack content vertically */
+  justify-content: center;  /* center vertically */
+  height: 100%;             /* fill the parent container height */
+  padding: 20px;            /* optional padding */
+  box-sizing: border-box;
+}
+
+
+
+.fort-container {
+  background-color:white;
+  width: 100%;
+  min-height: 400px; /* use min-height instead of fixed */
+  color: black;
+  padding: 20px;
+}
+
+.column-nourish {
+  display: flex;            /* enable flex layout */
+  flex-direction: column;   /* stack content vertically */
+  justify-content: center;  /* center content vertically */
+  height: 100%;             /* fill parent height */
+ /* padding: 20px;            /* optional spacing */
+  box-sizing: border-box;
+}
+
+.column-nourish-img {
+  height: 400px;        /* set desired height */
+  padding: 0;           /* remove padding if you want the image to fill fully */
+  border-radius: 8px;   /* optional rounded corners */
+  overflow: hidden;     /* hide any overflow from cropping */
+}
+
+.column-nourish-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;    /* fill the container without distortion */
+  display: block;
+}
